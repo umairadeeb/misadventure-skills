@@ -79,6 +79,12 @@ If it falls back to the demo voice, it tells you once and offers setup. Nothing 
 
 You get: a title with three alternates, an excerpt, tags, the post with `[PHOTO: ...]` markers, and a list of things to verify.
 
+### Instagram and TikTok slides
+
+`/misadventure-writer:insta-tiktok` turns a published post plus your shortlisted photos into a 9:16 carousel (2160x3840, one file for both platforms). Each slide gets a short funny line and a place note, set only on empty parts of the photo. You also get a contact sheet and `captions.md` with an Instagram caption, a TikTok title and description, hashtags with confidence marks, and alt text. Nothing is posted; you post by hand.
+
+Needs ImageMagick 7 (`magick`) and `exiftool`. Copy `skills/insta-tiktok/social-style.template.md` to `~/.config/misadventure-writer/social-style.md` and list your font files there.
+
 ## Repo layout
 
 ```
@@ -90,6 +96,11 @@ skills/misadventure-writer/
   voice-template/      blank voice profile
   example-voice/       fictional demo voice and sample posts
   voice/               YOUR private voice (gitignored, not shipped)
+skills/insta-tiktok/
+  SKILL.md             photos + post -> captioned 9:16 slides and captions
+  scripts/slide.sh     ImageMagick helper: frame, empty-space zones, text, contact sheet
+  references/          sizes, safe zones, caption limits
+  social-style.template.md  blank style file (fonts, sizes, output folder)
 ```
 
 ## Contributing
