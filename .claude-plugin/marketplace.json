@@ -8,7 +8,7 @@
       "name": "misadventure-writer",
       "source": "./",
       "description": "Write funny, self-deprecating travel blog posts in your own voice.",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ]
 }
