@@ -7,11 +7,14 @@
 #   slide.sh zones IMG [COLS ROWS]         -> busyness + brightness per grid cell (default 4x8)
 #   slide.sh text  IMG OUT FONT PT COLOR X Y W H ALIGN TEXT
 #                                          -> draw wrapped TEXT inside box X,Y,W,H with a soft shadow
+#                                          prints the rendered text height in px
+#   slide.sh scrim IMG OUT Y0 Y1 [ALPHA]   -> soft dark band from Y0 to Y1 (default alpha 0.45),
+#                                          for readable text over busy but unimportant areas
 #   slide.sh sheet OUT IMG...              -> contact sheet for review
 set -euo pipefail
 
 W=2160 H=3840
-cmd=${1:?usage: slide.sh info|frame|zones|text|sheet ...}; shift
+cmd=${1:?usage: slide.sh info|frame|zones|text|scrim|sheet ...}; shift
 
 case "$cmd" in
 info)
@@ -65,6 +68,16 @@ text)
        -size "${w}x" caption:"$txt" -format '%h' info:)
   # Warn, don't fail: the caller picks a smaller size or a bigger box.
   (( th <= h )) || echo "WARN: text is ${th}px tall, box is ${h}px. Shrink PT or grow the box." >&2
+  echo "$th"
+  ;;
+
+scrim)
+  in=$1 out=$2 y0=$3 y1=$4 a=${5:-0.45}
+  bh=$((y1 - y0))
+  # Band is padded by 200 px each side and blurred so it has no hard edge.
+  magick "$in" \( -size "${W}x${bh}" xc:"rgba(0,0,0,${a})" -background none -gravity Center \
+      -extent "${W}x$((bh + 400))" -channel A -blur 0x90 +channel \) \
+    -gravity NorthWest -geometry "+0+$((y0 - 200))" -composite -type TrueColor -strip -quality 92 "$out"
   ;;
 
 sheet)
