@@ -96,12 +96,13 @@ Roughly 7 info slides to 3 funny ones. Alternate them; don't clump the jokes tog
 4. Choose the text colour from the area's brightness:
    - bright > 0.65: dark text `#1a1a1a`
    - otherwise: white `#ffffff`
-5. If no area qualifies, **stop and ask the user**. Show them the base image and offer these options:
+5. Busy but unimportant areas need a band behind the text. Examples: rock walls in a gorge, or forest canopy. Use `slide.sh scrim` (a soft dark band) behind the text, and flag that slide at the preview checkpoint.
+6. If no area qualifies, **stop and ask the user**. Show them the base image and offer these options:
    - move the crop
    - switch between blurfill and cover
    - use the Note only
    - put no text on this slide
-6. Render the text with `slide.sh text` into `<out>/work/preview/NN-<place>.jpg`, never into `slides/` yet. Use the font sizes from `social-style.md`. If the script prints `WARN`, shrink the text or reflow it; never let it run outside the area.
+7. Render the text with `slide.sh text` into `<out>/work/preview/NN-<place>.jpg`, never into `slides/` yet. Use the font sizes from `social-style.md`. If the script prints `WARN`, shrink the text or reflow it; never let it run outside the area.
 
 ## Step 7: Preview checkpoint (stop here)
 
