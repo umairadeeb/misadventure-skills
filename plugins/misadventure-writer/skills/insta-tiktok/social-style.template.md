@@ -21,5 +21,5 @@ Use one font pair for the whole carousel.
 
 ## Output
 
-- Folder: ~/.config/misadventure-writer/social/<post-slug>/
+- Folder: ~/Pictures/misadventure-writer/<post-slug>/
 - Open it in Finder when done: yes
