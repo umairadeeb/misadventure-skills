@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: options-before-draft
+expected_outcome: |
+  Lists options with pros, cons and Google Maps links, asks which to include, and does not produce a day-by-day itinerary.

@@ -1,7 +1,7 @@
 {
   "name": "misadventure-planner",
   "description": "Research and plan trips around your travel style, and save the itinerary as Markdown or into TREK.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "umairadeeb"
   },
