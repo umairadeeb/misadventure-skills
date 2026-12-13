@@ -43,7 +43,7 @@ Read [references/sources.md](references/sources.md) for where to look and which 
 
 ## 4. Research
 
-Gather more candidates than the trip can hold, then cut to fit the profile. For each day check:
+Gather far more candidates than the trip can hold. Sweep every category within the travel radius: the user's own ideas, each museum and attraction of the base city (including niche ones such as transport or toy museums), towns, nature, wildlife, viewpoints, indoor and child-friendly options. Do not stop at the famous few. For each candidate check:
 
 - **Season:** open on those dates? Trail bans, snow, road closures, hut and campsite opening months, ferry timetables.
 - **Time:** real drive, ferry and walking times, and daylight. Leave slack; arrivals, shopping and vehicle handover take hours.
@@ -57,7 +57,21 @@ Official pages (park, tourism board, operator) decide anything that can close, s
 
 Each sight, walk and place to sleep needs a source link; squares, neighbourhoods and stations can share the day's sources. Try the official page first. If it cannot be read, or sources disagree, note it under **To verify** and move on. For sleep, two or three candidates are better than one invented price. Do not present a remembered or guessed opening time, price or distance as fact: put it under **To verify**.
 
-## 5. Draft
+## 5. Options
+
+The traveller chooses; do not build an itinerary yet. Save all candidates to `~/Documents/misadventure-planner/<trip-name>/options.md`, grouped by area or theme. Include every place the user named, even ones you advise against. For each option give:
+
+- Google Maps link: `https://www.google.com/maps/search/?api=1&query=<URL-encoded name and town>`
+- Drive time from the base
+- Open or closed on each trip date, or "unverified"
+- Pros and cons for this group (children, infant, effort, weather, crowds, cost)
+- Source link
+
+Add a few ways to combine options into days, each with a Google Maps route link (`https://www.google.com/maps/dir/?api=1&origin=A&destination=B&waypoints=C%7CD`), but mark them as examples. Then ask which options they want and stop. Skip this step only if the user asks you to just draft it.
+
+## 6. Draft
+
+Build the itinerary from the chosen options.
 
 Save to `~/Documents/misadventure-planner/<trip-name>/draft.md`, where `<trip-name>` is short and hyphenated, such as `lofoten-2027-04`. If the folder already holds a draft, read it and ask whether to continue it or start a new version (`draft-2.md`). Never overwrite silently. Save as soon as the outline exists, so an interrupted session can resume.
 
@@ -83,7 +97,7 @@ Save to `~/Documents/misadventure-planner/<trip-name>/draft.md`, where `<trip-na
 
 Show any safety warnings, the at-a-glance table and the open questions, and revise until the user approves.
 
-## 6. Store the approved plan
+## 7. Store the approved plan
 
 Ask where it should go and in what format: keep the Markdown, or create it in TREK. Offer TREK only if its tools are connected.
 
