@@ -13,11 +13,11 @@ Work through the steps in order. Ask questions in batches, not one at a time.
 
 The profile is at `~/.config/misadventure-planner/traveler-profile.md`.
 
-If it exists, read it, summarise it in two or three lines, and ask whether anything changed. If it does not exist, interview the user using [references/traveler-profile.md](references/traveler-profile.md), show the result, and save it after they confirm. The profile is private: never copy it into a repository.
+If it exists, read it, summarise it in two or three lines, and ask whether anything changed. If it does not exist, interview the user using [references/traveler-profile.md](references/traveler-profile.md), show the result, and save it after they confirm. The confirmation can share a message with the trip questions below. If the user declines or says to skip the profile, do not save one; ask only what this trip needs. The profile is private: never copy it into a repository.
 
 ## 2. This trip (every time)
 
-Ask for whatever the request has not already answered:
+Ask for whatever the request has not already answered. Pre-fill from the profile and let the user confirm or override. For a date without a year, assume the next one and say so.
 
 - **Trip type.** Offer these, and allow mixes or a custom one:
   1. Hiking with mountain hut stays
@@ -37,7 +37,7 @@ Ask every time, even with a full profile: the same person wants different things
 
 Before researching, check which tools this session has, including deferred and MCP tools. Look for trip planners (TREK), maps and places, past location history, photo libraries and weather. Tell the user in one short list what you will use, what is missing and what failed to connect. A missing tool never stops the plan.
 
-If a trip planner or location history is connected, read past trips (read only). Use them to skip places already visited and to judge a realistic daily pace.
+If a trip planner or location history is connected, read past trips (read only), unless the user says not to. Use them to skip places already visited and to judge a realistic daily pace.
 
 Read [references/sources.md](references/sources.md) for where to look and which sites block direct fetching.
 
@@ -51,9 +51,11 @@ Gather more candidates than the trip can hold, then cut to fit the profile. For 
 - **Bad weather:** one alternative per outdoor day.
 - **Sleep:** a named place each night that fits the trip type.
 
+If a must-do is closed or unsafe on those dates, do not schedule it. Say so first, with the source, offer an alternative and say when it would be possible.
+
 Official pages (park, tourism board, operator) decide anything that can close, sell out or cost money. Add a line of history or why the place matters where it helps the traveller choose.
 
-Every place in the plan needs a source link. Do not present a remembered or guessed opening time, price or distance as fact: put it under **To verify**.
+Each sight, walk and place to sleep needs a source link; squares, neighbourhoods and stations can share the day's sources. Try the official page first. If it cannot be read, or sources disagree, note it under **To verify** and move on. For sleep, two or three candidates are better than one invented price. Do not present a remembered or guessed opening time, price or distance as fact: put it under **To verify**.
 
 ## 5. Draft
 
@@ -69,17 +71,17 @@ Save to `~/Documents/misadventure-planner/<trip-name>/draft.md`, where `<trip-na
 ## Day 1: <title>
 - Plan, in order, with travel times
 - Why these places (short history or significance)
-- Walks: length, ascent, difficulty, child suitability
+- Walks, if any: length, ascent, difficulty, and child suitability when children come
 - Sleep
 - If the weather is bad
 - Sources
 
 ## Book ahead
-## Budget estimate
+## Budget estimate (transport, sleep, food, activities; mark your own guesses)
 ## To verify
 ```
 
-Show the at-a-glance table and the open questions, and revise until the user approves.
+Show any safety warnings, the at-a-glance table and the open questions, and revise until the user approves.
 
 ## 6. Store the approved plan
 

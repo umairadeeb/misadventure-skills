@@ -17,6 +17,6 @@ Use these together with web search and any connected places tool.
 
 Blocked means blocked: use web search with the domain filter, or another source. Do not work around a site's bot protection.
 
-Also check the official sources for the destination: national and regional tourism boards, park authorities, mountain hut and alpine club pages, road authority, ferry and transit operators, weather service and avalanche or fire warnings.
+Also check the official sources for the destination: national and regional tourism boards, park authorities, mountain hut and alpine club pages, road authority, ferry and transit operators, weather service and avalanche or fire warnings. In cities, use the museum's or monument's own site for hours and tickets. Outside summer, also check daylight hours, winter road status and which campsites are open.
 
 Places tools: a trip planner's own place search needs no extra key. A Google Maps CLI or skill needs `GOOGLE_MAPS_API_KEY`; check that it is set without printing it.
