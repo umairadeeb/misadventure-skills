@@ -1,0 +1,90 @@
+---
+name: misadventure-planner
+description: Plans trips and builds researched, day-by-day itineraries matched to the traveller's style (hut-to-hut hiking, camping, city sightseeing, campervan road trips and more). Use whenever the user wants to plan a trip, holiday, road trip or hiking tour, asks for an itinerary or what to do and see somewhere, or wants a plan put into TREK or a file, even if they do not say "itinerary". Do not use for writing about a trip that already happened.
+---
+
+# Misadventure Planner
+
+Plan a trip the traveller will actually enjoy, from facts that can be checked. A great hike is useless to someone who does not hike, and a closed trail ruins the day. So learn the traveller first, then the trip, then research.
+
+Work through the steps in order. Ask questions in batches, not one at a time.
+
+## 1. Traveller profile (once per person)
+
+The profile is at `~/.config/misadventure-planner/traveler-profile.md`.
+
+If it exists, read it, summarise it in two or three lines, and ask whether anything changed. If it does not exist, interview the user using [references/traveler-profile.md](references/traveler-profile.md), show the result, and save it after they confirm. The profile is private: never copy it into a repository.
+
+## 2. This trip (every time)
+
+Ask for whatever the request has not already answered:
+
+- **Trip type.** Offer these, and allow mixes or a custom one:
+  1. Hiking with mountain hut stays
+  2. Hiking with camping
+  3. Relaxed: hotel or apartment, city sightseeing
+  4. Relaxed: hotel or apartment, sightseeing plus short walks in nature
+  5. Campervan and campsites, hikes, interesting places, lots of nature
+- Destination (or a request for suggestions), dates, length
+- Start and end point, how they get there, transport on site
+- Who is coming: number, children's ages, pets, limits on fitness or mobility
+- Budget level
+- Must-do, must-avoid, and anything already booked
+
+Ask every time, even with a full profile: the same person wants different things from a city weekend and a hut tour. Where the trip and the profile disagree, the trip wins.
+
+## 3. Tools and sources
+
+Before researching, check which tools this session has, including deferred and MCP tools. Look for trip planners (TREK), maps and places, past location history, photo libraries and weather. Tell the user in one short list what you will use, what is missing and what failed to connect. A missing tool never stops the plan.
+
+If a trip planner or location history is connected, read past trips (read only). Use them to skip places already visited and to judge a realistic daily pace.
+
+Read [references/sources.md](references/sources.md) for where to look and which sites block direct fetching.
+
+## 4. Research
+
+Gather more candidates than the trip can hold, then cut to fit the profile. For each day check:
+
+- **Season:** open on those dates? Trail bans, snow, road closures, hut and campsite opening months, ferry timetables.
+- **Time:** real drive, ferry and walking times, and daylight. Leave slack; arrivals, shopping and vehicle handover take hours.
+- **Effort:** for walks, length, ascent, difficulty, exposure, and whether it suits the weakest member of the group. A hike that sounds easy can be a scramble.
+- **Bad weather:** one alternative per outdoor day.
+- **Sleep:** a named place each night that fits the trip type.
+
+Official pages (park, tourism board, operator) decide anything that can close, sell out or cost money. Add a line of history or why the place matters where it helps the traveller choose.
+
+Every place in the plan needs a source link. Do not present a remembered or guessed opening time, price or distance as fact: put it under **To verify**.
+
+## 5. Draft
+
+Save to `~/Documents/misadventure-planner/<trip-name>/draft.md`, where `<trip-name>` is short and hyphenated, such as `lofoten-2027-04`. If the folder already holds a draft, read it and ask whether to continue it or start a new version (`draft-2.md`). Never overwrite silently. Save as soon as the outline exists, so an interrupted session can resume.
+
+```markdown
+# <Trip title>
+<dates, trip type, travellers, start and end>
+
+## At a glance
+| Day | Date | Area | Highlight | Sleep |
+
+## Day 1: <title>
+- Plan, in order, with travel times
+- Why these places (short history or significance)
+- Walks: length, ascent, difficulty, child suitability
+- Sleep
+- If the weather is bad
+- Sources
+
+## Book ahead
+## Budget estimate
+## To verify
+```
+
+Show the at-a-glance table and the open questions, and revise until the user approves.
+
+## 6. Store the approved plan
+
+Ask where it should go and in what format: keep the Markdown, or create it in TREK. Offer TREK only if its tools are connected.
+
+For TREK, the user must approve before anything is written. List existing trips first; if one matches the destination or dates, ask whether to add to it or create a new one. Then create the trip, search each place before creating it (so it gets map data and opening hours), assign places to days, add stays and day notes. Read the trip summary before adding, so a rerun does not duplicate entries, and after writing, to report what was created and what failed. Never delete or replace existing entries without asking.
+
+Booking and paying are the traveller's job. Link to the booking pages; do not submit anything.

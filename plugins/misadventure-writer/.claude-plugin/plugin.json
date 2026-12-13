@@ -1,12 +1,18 @@
 {
   "name": "misadventure-writer",
   "description": "Write funny, self-deprecating travel blog posts in your own voice. Includes a setup interview that builds a private voice profile from your writing samples.",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "author": {
     "name": "umairadeeb"
   },
-  "homepage": "https://github.com/umairadeeb/misadventure-writer",
-  "repository": "https://github.com/umairadeeb/misadventure-writer",
+  "homepage": "https://github.com/umairadeeb/misadventure-skills",
+  "repository": "https://github.com/umairadeeb/misadventure-skills",
   "license": "MIT",
-  "keywords": ["travel", "blog", "humor", "writing", "skill"]
+  "keywords": [
+    "travel",
+    "blog",
+    "humor",
+    "writing",
+    "skill"
+  ]
 }
