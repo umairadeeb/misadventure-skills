@@ -8,7 +8,7 @@
       "name": "misadventure-writer",
       "source": "./plugins/misadventure-writer",
       "description": "Write funny, self-deprecating travel blog posts in your own voice.",
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     {
       "name": "misadventure-planner",
