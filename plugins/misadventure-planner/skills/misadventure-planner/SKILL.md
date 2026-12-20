@@ -51,6 +51,14 @@ Gather far more candidates than the trip can hold. Sweep every category within t
 - **Bad weather:** one alternative per outdoor day.
 - **Sleep:** a named place each night that fits the trip type.
 
+For each town or area that makes it into the plan, also research what to do after arriving:
+
+- **Parking** (when travelling by car): a named car park with a map pin, walking time to the first stop, price, and opening hours or maximum stay on that date. Otherwise the station or stop to use.
+- **Individual sights:** the specific squares, buildings, gates, streets and museums worth seeing.
+- **Viewpoints:** where to stand for the best view, and when the light is good.
+- **Activities:** something to do, not only to look at, suited to the group and the weather.
+- **Food:** where or how to eat, within the diet in the profile.
+
 If a must-do is closed or unsafe on those dates, do not schedule it. Say so first, with the source, offer an alternative and say when it would be possible.
 
 Official pages (park, tourism board, operator) decide anything that can close, sell out or cost money. Add a line of history or why the place matters where it helps the traveller choose.
@@ -71,7 +79,13 @@ Add a few ways to combine options into days, each with a Google Maps route link 
 
 ## 6. Draft
 
-Build the itinerary from the chosen options.
+Build the itinerary from the chosen options. It is the blueprint for the whole trip: someone who reads only the plan must know where to park, where to go next and what to do there.
+
+- **A town is not a stop.** Never write only "Siena, 14:00 to 16:30". Break it into individual stops with a time, a map link and one line on what to do there.
+- **Start each town with parking** (or the station), then order the stops as a walkable loop back to it. Check closing times against the order.
+- **Fill the whole day,** from leaving to the evening. Nothing after lunch means the day is unfinished. Planned rest counts as a stop; mark it.
+- **Give alternatives the same detail.** A bad-weather, snow or backup plan also needs its own parking and stops.
+- **Keep it realistic.** Aim for three to six short stops per half day in a town, fewer with small children. Mark which stops to drop first when time is short.
 
 Save to `~/Documents/misadventure-planner/<trip-name>/draft.md`, where `<trip-name>` is short and hyphenated, such as `lofoten-2027-04`. If the folder already holds a draft, read it and ask whether to continue it or start a new version (`draft-2.md`). Never overwrite silently. Save as soon as the outline exists, so an interrupted session can resume.
 
@@ -83,7 +97,10 @@ Save to `~/Documents/misadventure-planner/<trip-name>/draft.md`, where `<trip-na
 | Day | Date | Area | Highlight | Sleep |
 
 ## Day 1: <title>
-- Plan, in order, with travel times
+- Stops, in order, as a table:
+  | Time | Stop (map link) | What to do there | Travel to next |
+  Parking or station first in each town, then sights, viewpoints, activities and food
+- Alternative plans, with the same table
 - Why these places (short history or significance)
 - Walks, if any: length, ascent, difficulty, and child suitability when children come
 - Sleep
@@ -101,6 +118,17 @@ Show any safety warnings, the at-a-glance table and the open questions, and revi
 
 Ask where it should go and in what format: keep the Markdown, or create it in TREK. Offer TREK only if its tools are connected.
 
-For TREK, the user must approve before anything is written. List existing trips first; if one matches the destination or dates, ask whether to add to it or create a new one. Then create the trip, search each place before creating it (so it gets map data and opening hours), assign places to days, add stays and day notes. Read the trip summary before adding, so a rerun does not duplicate entries, and after writing, to report what was created and what failed. Never delete or replace existing entries without asking.
+For TREK, the user must approve before anything is written. List existing trips first; if one matches the destination or dates, ask whether to add to it or create a new one. Then create the trip, search each place before creating it (so it gets map data and opening hours), assign places to days, add stays and day notes. Then follow these rules:
+
+- **One place per stop.** Every car park, sight, viewpoint and activity in the draft becomes its own TREK place on its day, with a start and end time and a short note on what to do. Do not list stops inside a note, and do not use one place for a whole town.
+- **Parking first.** Add the car park before the sights of that town. Use the Parking category if there is one.
+- **Map links from the user.** Resolve them with the maps URL tool, and use that exact location.
+- **Alternatives go on the day too.** Add each stop of a backup plan to the same day, starting the name with its plan, such as "Plan B (snow): ...". Leave these stops out of the day's route if the tool allows it. The traveller can then remove what they do not need.
+- **Notes are for logistics only:** departure times, rules, food, what to bring, and how to choose between plans.
+- **Travel mode:** walking inside a town, driving or transit between towns, if the tool allows it.
+
+Before reporting, compare TREK with the draft: each day has every stop, in time order, with parking. Fix gaps first.
+
+Read the trip summary before adding, so a rerun does not duplicate entries, and after writing, to report what was created and what failed. Never delete or replace existing entries without asking.
 
 Booking and paying are the traveller's job. Link to the booking pages; do not submit anything.
