@@ -96,7 +96,7 @@ Needs ImageMagick 7 (`magick`) and `exiftool`. Copy `plugins/misadventure-writer
 
 ## misadventure-planner
 
-Say "plan a trip to ...". On first use it asks about your travel style and saves a private profile to `~/.config/misadventure-planner/traveler-profile.md`. Every time, it asks what kind of trip this is. It researches places with web search and whatever travel tools are connected, then lists the options with pros, cons and Google Maps links in `~/Documents/misadventure-planner/<trip-name>/options.md`. From the ones you pick it saves a draft to `draft.md` in the same folder. After you approve it, you can keep the Markdown or have it created in TREK through its MCP server.
+Say "plan a trip to ...". On first use it asks about your travel style and saves a private profile to `~/.config/misadventure-planner/traveler-profile.md`. Every time, it asks what kind of trip this is. It researches places with web search and whatever travel tools are connected, then lists the options with pros, cons and Google Maps links in `~/Documents/misadventure-planner/<trip-name>/options.md`. From the ones you pick it saves a draft to `draft.md` in the same folder: timed stops for each day, with parking, sights, viewpoints and activities in every town. After you approve it, you can keep the Markdown or have it created in TREK through its MCP server, with every stop as its own place.
 
 Verify opening times, trail conditions and prices yourself before you go.
 
