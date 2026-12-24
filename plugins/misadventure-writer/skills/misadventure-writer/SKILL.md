@@ -15,7 +15,7 @@ Turns raw trip material into a travel post that is actually funny and still true
 | `references/travel-craft.md` | Before drafting; covers openings, facts, titles, practical info |
 | `references/anti-slop.md` | During the de-slop pass and final audit |
 | `references/voice-setup.md` | Setup mode only |
-| `references/output-formats.md` | Step 7, when the voice profile names a platform other than plain Markdown |
+| `references/output-formats.md` | Step 7, when the voice profile names a platform other than plain Markdown, or when you choose the photos |
 
 ## Step 0: Find the voice profile
 
@@ -98,7 +98,7 @@ Default to clean Markdown. If the voice profile names a platform (Ghost, WordPre
 - **Title**, plus 3 alternative titles (funny but still telling the reader where the post is)
 - **Excerpt** (1 to 2 sentences)
 - **Tags**
-- **Post body**, with photo markers like `[PHOTO: goat incident]` where a photo would help
+- **Post body**, with photo markers like `[PHOTO: goat incident]` where a photo would help. If you pick the photos yourself, follow "Choosing photos for a gallery" in `references/output-formats.md`: no two similar-looking photos in one gallery
 - **To verify or fill in**: a short list of every `[TODO]`, every number or name worth double-checking, and anything you softened or left out
 
 Then ask what landed and what did not.
