@@ -44,7 +44,7 @@ Keep the helper parts (alternative titles, verification list) clearly separated 
 - Body in Markdown is accepted by Ghost's editor. Paste it directly.
 - Provide fields separately: Title, Excerpt (Ghost "Custom excerpt", 300 characters max), Tags (comma-separated), and suggested feature-image caption.
 - Use `[PHOTO: ...]` markers. Tell the user to replace each with an Image card.
-- For galleries, suggest a Gallery card at that marker.
+- For galleries, suggest a Gallery card at that marker. Choose its photos with the gallery rules in section 5.
 - If the user has a Ghost connector or API and wants you to create a draft, ask first. Create a draft only, never publish, and only after the user says yes in this conversation.
 
 ## 3. WordPress
@@ -79,6 +79,16 @@ summary: "..."
 - Place them where a photo helps the joke or the scene, usually after the setup line and before the payoff.
 - Don't describe photos you haven't been told about. If the user supplied captions, use them. If not, the marker describes the moment ("the ferry, departing"), not invented visual details.
 - Offer alt text only on request.
+
+### Choosing photos for a gallery
+
+These rules apply when you can see the actual photos (a photo library, a connected album, or files).
+
+- **Every photo in a gallery shows something different.** Differ by subject, place, or scale: a wide view, a close detail, an activity. The same scene zoomed, reframed, or shot a few minutes later counts as the same photo.
+- **Group near-duplicates first.** Before choosing, sort the photos by scene and keep the strongest one from each. Matching timestamps and locations are a hint; decide by looking.
+- **Check the whole post, not only each gallery.** Do not bring the same view back later unless the change is the point, such as sun and then storm.
+- **Three is a maximum, not a target.** If only two photos differ, use two. If only one does, use a single image. Never pad a row.
+- **Look before delivering.** Put the chosen photos side by side, one row per gallery, and replace any that could be mistaken for its neighbor. If you change a photo, check that the caption still matches.
 
 ## 6. Verification list
 
