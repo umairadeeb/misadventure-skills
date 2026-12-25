@@ -4,7 +4,7 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
-name="${1:-misadventure-writer}"
+name="${1:-writer}"
 skills="$(echo "$root"/plugins/*/skills/"$name")"
 [ -d "$skills" ] || { echo "ERROR: no skill named $name" >&2; exit 1; }
 out="$root/dist"

@@ -1,5 +1,5 @@
 ---
-name: misadventure-writer
+name: writer
 description: Writes funny, witty, self-deprecating travel blog posts and trip write-ups that read like a friend telling a story at dinner, not like a tourism board or an AI. Use whenever the user wants to turn trip notes, a brain dump, voice-note transcripts, photo captions, or itinerary data into a travel blog post, trip report, travel recap, or day-by-day travel diary, or asks to punch up, add humor to, or de-slop a draft travel post. Also use for voice setup ("set up my travel blog voice"). Do not use for non-travel writing, SEO listicles, itineraries, or tourism copy.
 ---
 

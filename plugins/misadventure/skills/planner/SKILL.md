@@ -1,5 +1,5 @@
 ---
-name: misadventure-planner
+name: planner
 description: Plans trips and builds researched, day-by-day itineraries matched to the traveller's style (hut-to-hut hiking, camping, city sightseeing, campervan road trips and more). Use whenever the user wants to plan a trip, holiday, road trip or hiking tour, asks for an itinerary or what to do and see somewhere, or wants a plan put into TREK or a file, even if they do not say "itinerary". Do not use for writing about a trip that already happened.
 ---
 

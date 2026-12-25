@@ -1,6 +1,6 @@
 # Credits
 
-misadventure-writer is released under the MIT License (see `LICENSE`).
+misadventure-skills is released under the MIT License (see `LICENSE`).
 
 The anti-slop rules and the drafting workflow were informed by the open-source projects below. No files were copied. The ideas were read, deduplicated, rewritten in new words, and adapted for comedy, which in several cases means deliberately reversing the original rule (for example, blanket bans on fragments, em dashes, and groups of three).
 

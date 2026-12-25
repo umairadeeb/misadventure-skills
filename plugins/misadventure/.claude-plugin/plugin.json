@@ -1,7 +1,7 @@
 {
-  "name": "misadventure-writer",
-  "description": "Write funny, self-deprecating travel blog posts in your own voice. Includes a setup interview that builds a private voice profile from your writing samples.",
-  "version": "0.2.5",
+  "name": "misadventure",
+  "description": "Plan trips around your travel style, write funny, self-deprecating blog posts about them in your own voice, and turn posts into Instagram and TikTok slides.",
+  "version": "0.4.0",
   "author": {
     "name": "umairadeeb"
   },
@@ -13,6 +13,9 @@
     "blog",
     "humor",
     "writing",
+    "itinerary",
+    "planning",
+    "hiking",
     "skill"
   ]
 }

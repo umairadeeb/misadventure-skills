@@ -14,7 +14,7 @@ Platform facts and safe zones: `references/social-formats.md`. Read it before St
 
 Read these, in this order, and stop if one is missing:
 
-1. `~/.config/misadventure-writer/voice-profile.md`, the user's voice. If it is missing, offer the main misadventure-writer setup.
+1. `~/.config/misadventure-writer/voice-profile.md`, the user's voice. If it is missing, offer the main writer skill's setup.
 2. `~/.config/misadventure-writer/social-style.md`, the fonts, text rules, and output folder (default `~/Pictures/misadventure-writer/<post-slug>/`; never write slides under `~/.config`). If it is missing, copy `social-style.template.md` there and ask the user to fill in the fonts.
 3. Example posts in `~/.config/misadventure-writer/examples/`, to calibrate the jokes.
 
